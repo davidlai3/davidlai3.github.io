@@ -287,6 +287,19 @@ h3 {
   color: #fff;
 }
 
+/* ponytail: -12px pulls the first glyph flush with the hero text's left edge */
+.hero-social {
+  margin-left: -12px;
+}
+
+.hero-social .icon-btn {
+  color: #fff;
+}
+
+.hero-social .icon-btn i {
+  line-height: 1;
+}
+
 .social-contact .github {
   color: #1a1a1a;
 }
