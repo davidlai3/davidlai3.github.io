@@ -254,37 +254,6 @@ h3 {
   margin: 0 0 32px;
 }
 
-.hero-btns {
-  display: flex;
-  gap: 14px;
-  justify-content: flex-start;
-  flex-wrap: wrap;
-}
-
-.contactme {
-  position: relative;
-  padding: 11px 0;
-  width: 160px;
-  text-align: center;
-  background: none;
-  color: #fff;
-  border: 2px solid #fff;
-  font-family: 'Outfit', sans-serif;
-  font-weight: 600;
-  font-size: 15px;
-  letter-spacing: 1px;
-  display: inline-block;
-  border-radius: 5px;
-  text-shadow: none;
-  cursor: pointer;
-  transition: background 0.2s, color 0.2s;
-}
-
-.contactme:hover {
-  background: #fff;
-  color: #000879;
-}
-
 /* ============================================================
    ICON BUTTONS (hero social + contact)
    ============================================================ */
